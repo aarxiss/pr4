@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична робота 4: Робота з DOM та подіями</title>
+<style>
+    body { font-family: sans-serif; padding: 20px; }
+    #taskList { list-style-type: none; padding: 0; }
+    #taskList li { 
+        padding: 8px; 
+        margin-bottom: 5px; 
+        background-color: #f4f4f4; 
+        cursor: pointer;
+        border-radius: 4px;
+        transition: background-color 0.2s;
+    }
+    #taskList li:hover { background-color: #ffcccc; }
+</style>
+</head>
+<body>
+<h1>Практична робота №4: Робота з DOM та подіями</h1>
+
+<div>
+    <input type="text" id="taskInput" placeholder="Введіть завдання">
+    <button id="addTask">Додати завдання</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
